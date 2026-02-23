@@ -43,11 +43,13 @@
     "typescript-eslint": "^8.19.0",
     "webpack-cli": "^5.1.4"
   },
-  "packageManager": "pnpm@10.5.2+sha512.da9dc28cd3ff40d0592188235ab25d3202add8a207afbedc682220e4a0029ffbff4562102b9e6e46b4e3f9e8bd53e6d05de48544b0c57d4b0179e22c76d1199b",
+  "packageManager": "pnpm@10.30.1+sha512.3590e550d5384caa39bd5c7c739f72270234b2f6059e13018f975c313b1eb9fefcc09714048765d4d9efe961382c312e624572c0420762bdc5d5940cdf9be73a",
   "pnpm": {
-    "onlyBuiltDependencies": [
-      "@nestjs/core",
-      "nx"
-    ]
+    "allowBuilds": {
+      "@nestjs/core": true,
+      "@parcel/watcher": true,
+      "@swc/core": true,
+      "nx": true
+    }
   }
 }
